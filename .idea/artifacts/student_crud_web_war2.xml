@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="war" name="student-crud-web:war2">
+    <output-path>$PROJECT_DIR$/out/artifacts/student_crud_web_war2</output-path>
+    <root id="archive" name="student-crud-web_war.war">
+      <element id="artifact" artifact-name="student-crud-web:war exploded" />
+    </root>
+  </artifact>
+</component>
